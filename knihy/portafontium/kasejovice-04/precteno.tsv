@@ -1243,3 +1243,4 @@ snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz
 88	1705-12-19	N	Zborovice	dítě: Tomáš; otec: Jan [příjmení Rotrypal ?]; matka: Dorota		nízká	claude-sonnet-5-5/xhigh 2026-11-03	
 88	1705-12-21	N	Třáně (křest ve farním kostele sv. Jakuba)	dítě: Tomáš; otec: Vít Kučera, zahradník panský (Schlüsselburg); matka: Kateřina	kmotři: Vojtěch Palše sládek zámku; otec zahradník ale příjmení Kučera (Třáně)	střední	claude-sonnet-5-5/xhigh 2026-11-03	
 88	1705-12-31	N	Předmíř	dítě: Dorota; otec: Jakub [příjmení Teyze/Tejce ?]; matka: Maryena		nízká	claude-sonnet-5-5/xhigh 2026-11-03	
+180	1722-05-17	N	Předmíř (fara Kasejovice)	dítě: Magdalena, manželská dcera; otec: Martin Paleček; matka: Mařena	datum 17. 5. 1722 je datum křtu; kmotra: Mařena, manželka Vavřince Kaše [?]; svědci: Kateřina, dcera † Jakuba Kregčího [?], a Pavel … [?], všichni ze vsi Křiště [?]	střední	claude-opus-5-5/high (z dějin domu, přeneseno 2026-12-23)	
