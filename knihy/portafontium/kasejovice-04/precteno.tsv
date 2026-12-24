@@ -1,4 +1,4 @@
-snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz
+snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz	text
 4	1690-01-15	N	Žeborovice (Zborovice)	dítě: Pavel; otec: Karel [příjmení nečitelné], mlynář žeborovský; matka: Anna	kmotři Pavel Wymlel, Bartoloměj Ganauš, Anna dcera Matěje Wymlela z Kasejovic	nízká	claude-sonnet-5-5/xhigh 2026-11-03	
 4	1690-01-15	N	Žeborovice (Zborovice)	dítě: Pavel; otec: Tobiáš [příjmení nečitelné]; matka: Margana	kmotři Petr Tyšťek [?] konvář, Jiřík Krejčí	nízká	claude-sonnet-5-5/xhigh 2026-11-03	
 4	1690-01-24	N	Kasejovice	dítě: Matěj; otec: Jan [příjmení nečitelné]; matka: Salomena	kmotr Matěj Janota šenkýř panského domu	nízká	claude-sonnet-5-5/xhigh 2026-11-03	
@@ -1243,3 +1243,4 @@ snimek	datum	typ	obec	osoby	ostatni	jistota	cetl	odkaz
 88	1705-12-19	N	Zborovice	dítě: Tomáš; otec: Jan [příjmení Rotrypal ?]; matka: Dorota		nízká	claude-sonnet-5-5/xhigh 2026-11-03	
 88	1705-12-21	N	Třáně (křest ve farním kostele sv. Jakuba)	dítě: Tomáš; otec: Vít Kučera, zahradník panský (Schlüsselburg); matka: Kateřina	kmotři: Vojtěch Palše sládek zámku; otec zahradník ale příjmení Kučera (Třáně)	střední	claude-sonnet-5-5/xhigh 2026-11-03	
 88	1705-12-31	N	Předmíř	dítě: Dorota; otec: Jakub [příjmení Teyze/Tejce ?]; matka: Maryena		nízká	claude-sonnet-5-5/xhigh 2026-11-03	
+180	1722-05-17	N	Předmíř (fara Kasejovice)	dítě: Magdalena, manželská dcera; otec: Martin Paleček; matka: Mařena	datum 17. 5. 1722 je datum křtu; kmotra: Mařena, manželka Vavřince Kaše [?]; svědci: Kateřina, dcera † Jakuba Kregčího [?], a Pavel … [?], všichni ze vsi Křiště [?]; text je pracovní přepis: pravopis místy zjednodušený, konce řádků neoznačené	střední	claude-opus-5-5/high (z rodokmenu, přeneseno 2026-12-24)		17. Ze wsy Předmiřže. Okřtěna Magdalena wlastnj dcera Martina Palečka, Mařeny Materže. Kmotr Lewans: Mařena Manželka Wawřince Kaše[?]. Swědkowé: Kateřina dcera po neb. Jakubowj Kregčím[?], Pawel …[?], wssicknj ze wsy Křisstie[?].
