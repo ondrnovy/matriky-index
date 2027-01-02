@@ -1,0 +1,12 @@
+archiv: "vca"
+kniha: "b7e6597d"
+nazev: "Sbírka matrik Východočeského kraje, sign.: 1662, 1648-1712"
+farnost: "Polička"
+roky: "1648–1712"
+url: "https://aron.vychodoceskearchivy.cz/apu/b7e6597d-dbf5-4887-bf65-e5fb7bdaec64"
+obsah: "snímek = číslo snímku na portálu, L a R = levá a pravá strana; oddaní 1648–1712, latinsky (1648–1650) a česky; i přifařené vsi (Borová, Kamenec, Korouhev, Oldřiš, Pustá Rybná, Sádek, Telecí, Trhonice)"
+poznamka: "přečtena jen část knihy, tyto snímky celé"
+precteno_cele:
+  - snimky: "4R, 5–8, 34–36, 46, 53–55, 57, 68, 74, 88, 94, 96–99, 104–114, 116, 120, 124"
+    typ: O
+    cetl: chalda, claude-opus-5-6/medium 2027-01-02
