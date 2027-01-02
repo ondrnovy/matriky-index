@@ -1028,7 +1028,7 @@ Pak mi dej jeden blok kódu:
   1. číslo snímku (vím-li stranu, hned za ním L pro levou nebo R pro pravou)
   2. datum jako RRRR-MM-DD, nebo jen RRRR-MM či RRRR
   3. typ: N = narození nebo křest, O = sňatek, Z = úmrtí nebo pohřeb, P = převod gruntu, S = soupis nebo sčítání, J = jiné
-  4. obec a číslo domu
+  4. obec a za ní číslo popisné, například „Lhota 7“; když číslo v poznámkách není, jen obec
   5. osoby s rolemi, například „dítě: Jan; otec: Josef Novák, sedlák; matka: Anna“, „ženich: Jan Novák; nevěsta: Anna Malá“ nebo „zemřelý: Jan Novák“
   6. všechno ostatní: kmotři, svědci, věk, příčina smrti
   7. jistota čtení: vysoká, střední nebo nízká; prázdná být nesmí, takže když ji v poznámkách nemám, zeptej se mě jednou na všechny zápisy
@@ -1057,7 +1057,7 @@ function navodPrevodu(otevreny) {
 
 // Hlavička tabulky zápisů; rozeberTabulku ji podle prvního sloupce přeskočí. Vzorové zápisy jsou skutečné, čtení
 // souhlasí se snímky VZOR_KNIHY.
-const SLOUPCE = ["snímek", "datum", "typ", "obec", "osoby", "ostatní", "jistota", "doslovný text"];
+const SLOUPCE = ["snímek", "datum", "typ", "obec a volitelně číslo popisné", "osoby", "ostatní", "jistota", "doslovný text"];
 const VZOR_KNIHY = { url: "https://www.portafontium.eu/register/soap-pn/mirosov-01", nazev: "Mirošov 01, N, O, Z 1685–1718" };
 const VZOR_TABULKY = [
   ["45R", "1698-12-29", "N", "Trokavec", "dítě: Jan Tomáš; otec: Petr Boula; matka: Eva", "kmotr: Adam Pastejř; svědci: Řehoř Chalupný, Kateřina Kovářka", "vysoká",
@@ -1087,7 +1087,7 @@ function vicZapisu(prevod) {
           <li><b>snímek:</b> pořadí v prohlížeči archivu, u dvoustrany za ním L (levá) nebo R (pravá)</li>
           <li><b>datum:</b> 1790-03-01 nebo 1. 3. 1790, neznámý den vynechte (1790-03)</li>
           <li><b>typ:</b> ${Object.entries(TYPY_ZAPISU).map(([k, v]) => `${k} (${v})`).join(", ")}</li>
-          <li><b>obec</b> dnešním názvem a číslo domu</li>
+          <li><b>obec</b> dnešním názvem a volitelně číslo popisné, například Lhota 7</li>
           <li><b>osoby</b> s rolemi, oddělené středníkem</li>
           <li><b>ostatní:</b> kmotři, svědci, věk, příčina smrti</li>
           <li><b>jistota</b> čtení: ${JISTOTY.join(", ")}</li>
@@ -1160,7 +1160,7 @@ async function formularZapisu(param) {
           `<option value="${k}" ${param.typ === k ? "selected" : ""}>${k} – ${v}</option>`).join("")}</select></label>
         <label>Datum<input type="text" id="z-datum" placeholder="1790-03-01" value="${esc(param.datum || "")}">
           <span class="napoveda-pole">neznámý den vynechte (1790-03), nejistý rok ~1790</span></label>
-        <label>Obec a číslo domu (dnešním názvem)<input type="text" id="z-obec" placeholder="Lhota 7" value="${esc(param.obec || "")}"></label>
+        <label>Obec (dnešním názvem) a volitelně číslo popisné<input type="text" id="z-obec" placeholder="Lhota 7" value="${esc(param.obec || "")}"></label>
       </div>
       <div class="pole" id="z-role"></div>
       <div class="pole">

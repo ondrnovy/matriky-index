@@ -17,7 +17,7 @@ body:
       description: >-
         Na samostatný řádek odkaz na knihu na portálu archivu; u knihy, která v indexu ještě není, za něj název
         a roky. Pod něj zápisy té knihy, jeden na řádek, sloupce oddělené tabulátorem (tabulka zkopírovaná
-        z Excelu): snímek, datum, typ (N/O/Z/P/S/K/J), obec a číslo domu, osoby, ostatní, jistota
+        z Excelu): snímek, datum, typ (N/O/Z/P/S/K/J), obec a volitelně číslo popisné (Lhota 7), osoby, ostatní, jistota
         (vysoká/střední/nízká) a doslovný text celého zápisu, přesně jak ho napsal písař, konec každého řádku zápisu
         značený | (nepovinný, ale nejcennější, počítač se na něm učí číst ruku písaře). Pak další kniha a její zápisy.
         [?] patří jen za slovo, kterým si ani po zvětšení snímku nejste jistí, … jen místo toho, co přečíst nejde.
