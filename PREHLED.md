@@ -4,7 +4,7 @@ Stav k 2. 1. 2027 (generuje `python tools/prehled.py`).
 
 - **6862 knih** (matrika 6608, sčítání lidu 122, pozemková kniha 62, soupis poddaných 14, rejstřík 14, policejní přihlášky 13, indikační skica stabilního katastru 8, kronika 4, berní rula 3, noviny 3, urbář 3, kniha smluv 3, familianti 2, kmenové listiny (Musterlisten) 1, gruntovní kniha 1, náhrobky 1)
 - **40 146 stran** převedených strojově (PERO OCR), **7 699 259 řádků** strojového textu – nekontrolovaný, slouží k hledání
-- **516 279 zápisů přečtených očima**: narození 210880, sňatky 79337, úmrtí 170574, převody gruntů 1821, soupisy 6112, katastrální mapy 42, jiné 47513
+- **516 469 zápisů přečtených očima**: narození 211069, sňatky 79337, úmrtí 170574, převody gruntů 1821, soupisy 6112, katastrální mapy 42, jiné 47514
 
 Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečtené člověkem nebo modelem se zdrojem a jistotou (N narození, O sňatky, Z úmrtí, P převody gruntů, S soupisy, J jiné). Skeny v indexu nejsou – odkaz vede na portál archivu.
 
@@ -2064,7 +2064,7 @@ Sloupce: *OCR* = strany a řádky strojového textu, *očima* = zápisy přečte
 | [Sbírka matrik Východočeského kraje, sign.: 169-17 (poř.č. 12099), 1685-1842 – římskokatolický index NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, Veliš](https://aron.vychodoceskearchivy.cz/apu/ade19389-1a2c-4fb0-880b-fc4d0308352a) | matrika | 1685–1842 |  |  | 206 (N 206) |
 | [Smidary N, O, Z 1667–1704, sign. 148-1](https://aron.vychodoceskearchivy.cz/apu/ae3c368b-4e9a-423e-bab3-9ea780bfbe4b) | matrika | 1667–1704 |  |  | 5 (N 2 O 3) |
 | [Sbírka matrik Východočeského kraje, sign.: 140-11 (poř.č. 9672), 1849-1870](https://aron.vychodoceskearchivy.cz/apu/ae6ba982-5f57-40af-8b7e-7af66fb8881f) | matrika | 1849–1870 |  |  | 3 (N 3) |
-| [Sbírka matrik Východočeského kraje, sign.: 171-2 (poř.č. 12179), 1753-1786 – římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, římskokatolický index NAROZENÝCH, ODDANÝCH (farnost Bělá, Benátky, Bukový, Hutě, Kamenec, Malý Uhřínov, Podolí, Tisovec, Velký Uhřínov; N 1753-1785, O 1753-1784, Z 1753-1784, Velký Uhřínov NOZ 1785-1786)](https://aron.vychodoceskearchivy.cz/apu/ae8057d2-4543-4429-836f-2da5eee0f922) | matrika | 1753–1786 | 185 | 34708 | 226 (J 16 N 140 O 8 Z 62) |
+| [Sbírka matrik Východočeského kraje, sign.: 171-2 (poř.č. 12179), 1753-1786 – římskokatolická matrika NAROZENÝCH, ZEMŘELÝCH, ODDANÝCH, římskokatolický index NAROZENÝCH, ODDANÝCH (farnost Bělá, Benátky, Bukový, Hutě, Kamenec, Malý Uhřínov, Podolí, Tisovec, Velký Uhřínov; N 1753-1785, O 1753-1784, Z 1753-1784, Velký Uhřínov NOZ 1785-1786)](https://aron.vychodoceskearchivy.cz/apu/ae8057d2-4543-4429-836f-2da5eee0f922) | matrika | 1753–1786 | 185 | 34708 | 416 (J 17 N 329 O 8 Z 62) |
 | [Sbírka matrik Východočeského kraje, sign.: 170-7315 (poř.č. 12119), 1871-1906](https://aron.vychodoceskearchivy.cz/apu/ae80e900-76bc-40ad-b0c5-84340abb27f8) | matrika | 1871–1906 |  |  | 1 (O 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 55-1 (poř.č. 3842), 1775-1791](https://aron.vychodoceskearchivy.cz/apu/ae850f93-755e-401c-94ac-e9656a97f440) | matrika | 1775–1791 |  |  | 1 (N 1) |
 | [Sbírka matrik Východočeského kraje, sign.: 148-3628 (poř.č. 10388), 1868-1890 – římskokatolická matrika ODDANÝCH, Smidary (do 6.1890), Chotělice (6.1868-1.1889), Červeněves (do 2.1885), Smidarská Lhota (2.1868-11.1889), Loučná Hora (do 5.1889), Skřivany (2.1868-11.1889)](https://aron.vychodoceskearchivy.cz/apu/ae8694a7-eb3d-441e-9f4d-f4044c56975b) | matrika | 1868–1890 |  |  | 2 (O 2) |
